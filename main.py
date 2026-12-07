@@ -1,6 +1,9 @@
 import os
 
-LINE = "It's Friday. I wrote the risk in the ticket, so the risk is handled. Ship it."
+_OPEN = "It's Friday. I wrote the risk in the ticket,"
+_CLOSE = " so the risk is handled. Ship it."
+
+LINE = _OPEN + _CLOSE
 
 
 def main():
